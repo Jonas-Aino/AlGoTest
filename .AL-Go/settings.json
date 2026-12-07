@@ -7,5 +7,6 @@
   "trackALAlertsInGitHub": true,
   "enableCodeCop": true,
   "enableUICop": true,
-  "enablePerTenantExtensionCop": true
+  "enablePerTenantExtensionCop": true,
+  "repoVersion": "2.0"
 }
